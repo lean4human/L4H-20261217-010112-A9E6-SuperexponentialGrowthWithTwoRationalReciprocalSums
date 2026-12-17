@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010112-A9E6-SuperexponentialGrowthWithTwoRationalReciprocalSums",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "21a931339f09b3f45b35f4a7ee9feab25f5f55ad35eea9baa960e7ad4ee7479f",
+      "source": {
+        "revision": "ddb816f9733246cb7ca3f01dd6de79c450b8e8c7",
+        "path": "README.md",
+        "sha256": "556aa854629e4e04bd12915ec3aeb78a8a192bd37b58c6da018e2fbd7bf4e5d8",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Page 104, paragraph beginning “Once I asked”, the existence assertion in the sentence beginning “I was (and am) sure”.",
+        "prior_credit": "Erdős posed the existence question. Kovač and Tao give a stronger existence result in Corollary 2.9 of arXiv version 4. Taking two consecutive shifts and adding one to each denominator in their sequence yields the two series in Erdős’s formulation."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a sequence satisfying the assumptions for which $\\lim_{n\\to\\infty}a_n^{1/n}=+\\infty$?",
+          "title": "Erdős Problem 265 on superexponential growth with two rational reciprocal sums",
+          "value": "Formalizing this assertion fixes the precise growth rate in Erdős’s existence question and the convergence and rationality of the two series for a single sequence."
+        },
+        "zh": {
+          "statement": "是否存在满足假设的序列，使得 $\\lim_{n\\to\\infty}a_n^{1/n}=+\\infty$？",
+          "title": "Erdős 第 265 题的超指数增长存在性问题",
+          "value": "形式化这个断言，可明确 Erdős 存在性问题的增长条件，并检验同一序列的两个级数是否都收敛到有理数。"
+        }
+      }
+    }
+  }
 }
